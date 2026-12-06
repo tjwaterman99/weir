@@ -1,0 +1,6 @@
+{
+  "name": "weir",
+  "description": "Work with repositories that weir mirrors read-only: find them, search them, and make changes through git worktrees.",
+  "author": { "name": "Tom Waterman" },
+  "keywords": ["git", "mirrors", "worktrees"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "weir",
+  "owner": { "name": "Tom Waterman" },
+  "plugins": [
+    {
+      "name": "weir",
+      "source": "./",
+      "description": "Work with repositories that weir mirrors read-only: find them, search them, and make changes through git worktrees."
+    }
+  ]
+}

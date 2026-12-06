@@ -128,6 +128,17 @@ weir provider / config / version   setup
 
 `weir <command> --help` describes each one.
 
+## Claude Code skill
+
+The repo is also a Claude Code plugin with one skill, `weir`, which tells a coding agent how to
+work with the mirrors: find and search them, never change them, and make changes through a
+worktree.
+
+```
+/plugin marketplace add tjwaterman99/weir
+/plugin install weir@weir
+```
+
 ## Providers
 
 GitHub is supported. GitHub Enterprise Server should work but has not been tried against a real
